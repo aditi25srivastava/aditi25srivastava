@@ -106,20 +106,15 @@ Apart from coding, I enjoy contributing to open source, building projects in pub
 
 ## 📈 GitHub Contribution Graph
 
-
-
 <div align="center">
-
   <a href="https://github.com/aditi25srivastava">
     <img
-      src="https://github-contribution-growth-graph.qkitzero.xyz/graph/contributions?user=aditi25srivastava&theme=dark&size=large"
+      src="https://github-contribution-growth-graph.qkitzero.xyz/graph/contributions?user=aditi25srivastava&theme=react-dark&size=large"
       alt="GitHub Contribution Growth Graph"
       width="100%"
     />
   </a>
-
 </div>
-
 
 <br><br>
 
